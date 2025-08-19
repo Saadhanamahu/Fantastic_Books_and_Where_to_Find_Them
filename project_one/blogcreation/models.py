@@ -2,7 +2,6 @@ from django.db import models
 
 #models.py -> retrieves content from database and provides to the views
 
-# Create your models here.
 class BlogPost(models.Model):
     title=models.CharField(max_length=200)
     content=models.TextField()
